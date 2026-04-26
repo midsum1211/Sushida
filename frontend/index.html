@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <title>鮨打</title>
+    </head>
+    <body>
+        <!-- <スタート画面> -->
+        <div id="start-screen" style="display:block">
+            <h1>鮨打</h1>
+            <h2>タイピングゲーム</h2>
+            <p>ユーザー名 :<br>
+            <input id="input_user_name" type="text" name="user_name"></p>
+            <button id="start_button" type="button" name="start_botton">スタート</button>
+
+        </div>
+
+        <!-- <ゲーム画面> -->
+        <div id="game-screen" style="display:none">
+            <h2 id="typing_topic"></h2>
+            <input type="text" id="my_typing" name="my_typing">
+            <p>現在スコア:</p>
+            <h4 id="current_score"></h4>
+            <p>残り時間:</p>
+            <h4 id="left_time"></h4>
+            <button type="button" name="stop_button">中断</button>
+        </div>
+
+        <!-- <スコア画面> -->
+        <div id="score-screen" style="display:none">
+            <h3>スコア</h3>
+            <h2 id="final_score"></h2>
+            <h3>タイプ速度</h3>
+            <h2 id="typing_speed"></h2>
+            <h3>ミスタイピング</h3>
+            <h2 id="miss_times"></h2>
+
+            <button id="play_again_button">もう一度</button>
+            <button id="back_to_title_button">タイトル画面に戻る</button>
+
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>
